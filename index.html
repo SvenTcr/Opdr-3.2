@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opdr. 3.2</title>
+</head>
+<body>
+    <style>
+body{
+    background-color: skyblue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-left: 80px;
+}
+</style>
+
+    <h2>Boekingsformulier</h2>
+    <form action="/action_page">
+Voornaam * <br>
+<input type="text" pattern="[A-Z a-z]*" placeholder="Vul uw naam in!" required> <br> <br>
+Tussenvoegsel <br>
+<input type="text" pattern="[A-Z a-z]*" placeholder="Vul uw tussenvoegsel in!"> <br> <br>
+Achternaam * <br>
+<input type="text" pattern="[A-Z a-z]*" placeholder="Vul uw achternaam in!"> <br> <br>
+Geslacht * <br>
+<input type="radio" id="Man" name="geslacht" value="Man" checked>
+<label for="Man">Man</label> <br>
+<input type="radio" id="Vrouw" name="geslacht" value="Vrouw">
+<label for="Vrouw">Vrouw</label> <br>
+<input type="radio" id="Anders" name="geslacht" value="Anders">
+<label for="Anders">Anders</label> <br> <br>
+Adres * <br>
+<input type="text" placeholder="Vul uw stadnaam in!" required> <br> 
+<input type="text" pattern="[A-Z a-z]*" placeholder="Vul uw straatnaam in!" required>
+<input type="text" pattern="[1-999]" placeholder="Vul uw huisnummer in!" required> <br>
+<input type="text" placeholder="Vul uw postcode in!" pattern="[0-9 A_Z]{6}"><br> <br>
+E-mail adres * <br>
+<input type="email" placeholder="Vul uw E-mail adres in!" required> <br> <br>
+BSN nummer * <br>
+<input type="text" pattern="[0-9]{9}" placeholder="Vul uw BSN in!" required> <br> <br>
+Waar gaat u heen? * <br>
+<select name="land" id="land"> <br>
+<option value="Frankrijk">Frankrijk</option>
+<option value="Spanje">Spanje</option>
+<option value="Portugal">Portugal</option>
+<option value="Oostenrijk">Oostenrijk</option>
+<option value="Zwitserland">Zwitserland</option>
+<option value="Polen">Polen</option>
+<option value="Griekenland">Griekenland</option>
+</select> <br> <br>
+Datum van vertrek * <br>
+<input type="date" id="vertrek" name="vertrek" min="2025-10-1" max="2026-10-1"> <br> <br>
+Datum van aankomst * <br>
+<input type="date" id="vertrek" name="vertrek" min="2025-10-2" max="2026-10-1"> <br> <br>
+Aantal Personen * <br>
+<input type="number" placeholder="1 tm 4" name="aantreizigers" id="aantreizigers" min="1" max="4" required>
+<br> <br>
+Wachtwoord * <br>
+<input type="password" placeholder="Vul uw wachtwoord in!" required> <br> <br>
+<input type="submit" value="Boek nu!">
+
+    </form>
+</body>
+</html>
